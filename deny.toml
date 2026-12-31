@@ -1,0 +1,45 @@
+# Checked with `cargo deny check` (CI runs it). The list is the one in docs/DESIGN.md, "Stack". Do not widen it to
+# make a failing check pass: that is a decision for the project's maintainers.
+[graph]
+all-features = true
+targets = ["x86_64-unknown-linux-gnu", "aarch64-apple-darwin"]
+
+[licenses]
+allow = [
+    "MIT",
+    "Apache-2.0",
+    "BSD-2-Clause",
+    "BSD-3-Clause",
+    "ISC",
+    "Zlib",
+    "Unicode-3.0",
+    "Unlicense",
+    "MPL-2.0",
+]
+confidence-threshold = 0.9
+# Permissive licences that Apache-2.0 programs may include. Allowed for the named crate only, so that another crate
+# under one of them is looked at again.
+exceptions = [
+    # MIT without the duty to keep the notice (OSI approved). The crate offers it besides CC0-1.0.
+    { crate = "ppmd-rust", allow = ["MIT-0"] },
+    # BSD-like: keep the notice in source, do not misstate the origin, mark altered versions, no endorsement. No
+    # copyleft. Rust port of libbzip2.
+    { crate = "libbz2-rs-sys", allow = ["bzip2-1.0.6"] },
+    # Apache-2.0 with an added permission, which only removes duties.
+    { crate = "target-lexicon", allow = ["Apache-2.0 WITH LLVM-exception"] },
+]
+
+# Our own crates are not published.
+[licenses.private]
+ignore = true
+
+[bans]
+multiple-versions = "allow"
+wildcards = "allow"
+
+[advisories]
+yanked = "deny"
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"

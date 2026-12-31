@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-make-notes"
+description = "Enables the make_notes command without any pre-configured scope."
+commands.allow = ["make_notes"]
+
+[[permission]]
+identifier = "deny-make-notes"
+description = "Denies the make_notes command without any pre-configured scope."
+commands.deny = ["make_notes"]

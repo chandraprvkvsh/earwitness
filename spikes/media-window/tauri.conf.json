@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "identifier": "io.github.chandraprvkvsh.earwitness.spike.media",
+  "productName": "media-window",
+  "build": { "frontendDist": "ui" },
+  "app": {
+    "windows": [],
+    "security": {
+      "csp": "default-src 'self'; media-src http://127.0.0.1:*; connect-src http://127.0.0.1:*"
+    }
+  }
+}

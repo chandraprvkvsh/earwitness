@@ -1,0 +1,1217 @@
+{
+  "actions": [
+    {
+      "created": "2026-03-12 10:30",
+      "item": {
+        "done": false,
+        "due": "by Friday",
+        "dueDate": "2026-03-13",
+        "edited": false,
+        "endMs": 0,
+        "id": "a1",
+        "kind": "action",
+        "owner": "Dev",
+        "quotes": [
+          {
+            "quote": "I can update the pricing page by Friday",
+            "segment": 9,
+            "speaker": "Dev",
+            "startMs": 770400
+          }
+        ],
+        "startMs": 0,
+        "supported": true,
+        "text": "Update the pricing page"
+      },
+      "meeting": "00000000-0000-4000-8000-000000000001",
+      "title": "Beta pricing and launch date"
+    },
+    {
+      "created": "2026-03-12 10:30",
+      "item": {
+        "done": false,
+        "due": "next Wednesday",
+        "dueDate": "2026-03-18",
+        "edited": false,
+        "endMs": 0,
+        "id": "a2",
+        "kind": "action",
+        "owner": "Asha",
+        "quotes": [
+          {
+            "quote": "पाँच beta customers से बात करके feedback लाऊँगी",
+            "segment": 10,
+            "speaker": "Asha",
+            "startMs": 871200
+          }
+        ],
+        "startMs": 0,
+        "supported": true,
+        "text": "Collect feedback from five beta customers"
+      },
+      "meeting": "00000000-0000-4000-8000-000000000001",
+      "title": "Beta pricing and launch date"
+    },
+    {
+      "created": "2026-03-12 10:30",
+      "item": {
+        "done": false,
+        "due": "draft by Monday",
+        "dueDate": "2026-03-16",
+        "edited": false,
+        "endMs": 0,
+        "id": "a3",
+        "kind": "action",
+        "owner": "You",
+        "quotes": [
+          {
+            "quote": "I will write the launch email, draft by Monday",
+            "segment": 11,
+            "speaker": "You",
+            "startMs": 960000
+          }
+        ],
+        "startMs": 0,
+        "supported": true,
+        "text": "Write the launch email"
+      },
+      "meeting": "00000000-0000-4000-8000-000000000001",
+      "title": "Beta pricing and launch date"
+    },
+    {
+      "created": "2026-03-12 10:30",
+      "item": {
+        "done": false,
+        "due": "this afternoon",
+        "dueDate": null,
+        "edited": false,
+        "endMs": 0,
+        "id": "a4",
+        "kind": "action",
+        "owner": "Speaker 1",
+        "quotes": [
+          {
+            "quote": "I can review your change this afternoon",
+            "segment": 25,
+            "speaker": "Speaker 1",
+            "startMs": 489000
+          }
+        ],
+        "startMs": 0,
+        "supported": true,
+        "text": "Review the search change"
+      },
+      "meeting": "00000000-0000-4000-8000-000000000002",
+      "title": "Standup: import tests and search speed"
+    },
+    {
+      "created": "2026-03-12 10:30",
+      "item": {
+        "done": false,
+        "due": null,
+        "dueDate": null,
+        "edited": false,
+        "endMs": 0,
+        "id": "a5",
+        "kind": "action",
+        "owner": "You",
+        "quotes": [
+          {
+            "quote": "I will prepare the demo for the customer call",
+            "segment": 26,
+            "speaker": "You",
+            "startMs": 600000
+          }
+        ],
+        "startMs": 0,
+        "supported": true,
+        "text": "Prepare the demo for the customer call"
+      },
+      "meeting": "00000000-0000-4000-8000-000000000002",
+      "title": "Standup: import tests and search speed"
+    }
+  ],
+  "activity": [
+    {
+      "at": "2026-03-12 10:30:00",
+      "category": "notes",
+      "detail": null,
+      "id": 6,
+      "level": "info",
+      "meeting": "00000000-0000-4000-8000-000000000001",
+      "message": "Summary and notes ready",
+      "title": "Beta pricing and launch date"
+    },
+    {
+      "at": "2026-03-12 10:30:00",
+      "category": "transcription",
+      "detail": null,
+      "id": 5,
+      "level": "info",
+      "meeting": "00000000-0000-4000-8000-000000000001",
+      "message": "Transcript ready",
+      "title": "Beta pricing and launch date"
+    },
+    {
+      "at": "2026-03-12 10:30:00",
+      "category": "transcription",
+      "detail": null,
+      "id": 4,
+      "level": "info",
+      "meeting": "00000000-0000-4000-8000-000000000001",
+      "message": "Transcription: writing down what was said",
+      "title": "Beta pricing and launch date"
+    },
+    {
+      "at": "2026-03-12 10:30:00",
+      "category": "transcription",
+      "detail": null,
+      "id": 3,
+      "level": "info",
+      "meeting": "00000000-0000-4000-8000-000000000001",
+      "message": "Transcription: looking for speech and speakers",
+      "title": "Beta pricing and launch date"
+    },
+    {
+      "at": "2026-03-12 10:30:00",
+      "category": "transcription",
+      "detail": null,
+      "id": 2,
+      "level": "info",
+      "meeting": "00000000-0000-4000-8000-000000000001",
+      "message": "Transcription asked for",
+      "title": "Beta pricing and launch date"
+    }
+  ],
+  "answers": [
+    {
+      "answer": "The free plan is limited to five recordings a month. The reason was the worry that it gives away too much.",
+      "asked": "2026-03-12 10:30",
+      "cites": [
+        {
+          "created": "2026-03-12 10:30",
+          "meeting": "00000000-0000-4000-8000-000000000001",
+          "quote": "five recordings a month on the free plan",
+          "speaker": "You",
+          "startMs": 391200,
+          "title": "Beta pricing and launch date"
+        },
+        {
+          "created": "2026-03-12 10:30",
+          "meeting": "00000000-0000-4000-8000-000000000001",
+          "quote": "the free plan gives away too much",
+          "speaker": "Dev",
+          "startMs": 201600,
+          "title": "Beta pricing and launch date"
+        }
+      ],
+      "question": "What did we decide about the free plan?"
+    }
+  ],
+  "meeting": {
+    "followUp": {
+      "edited": false,
+      "id": "n10",
+      "text": "Hi both,\n\nthanks for today. We agreed on five recordings a month for the free plan, twelve dollars per seat for the team plan and two months free on yearly billing. The launch stays on the 26th for now; we check again on Tuesday.\n\nBest"
+    },
+    "items": [
+      {
+        "done": false,
+        "due": null,
+        "dueDate": null,
+        "edited": false,
+        "endMs": 0,
+        "id": "n1",
+        "kind": "decision",
+        "owner": null,
+        "quotes": [
+          {
+            "quote": "सिर्फ पाँच recordings per month रखते हैं",
+            "segment": 4,
+            "speaker": "Asha",
+            "startMs": 290400
+          },
+          {
+            "quote": "five recordings a month on the free plan",
+            "segment": 5,
+            "speaker": "You",
+            "startMs": 391200
+          }
+        ],
+        "startMs": 0,
+        "supported": true,
+        "text": "The free plan includes five recordings a month"
+      },
+      {
+        "done": false,
+        "due": null,
+        "dueDate": null,
+        "edited": false,
+        "endMs": 0,
+        "id": "n2",
+        "kind": "decision",
+        "owner": null,
+        "quotes": [
+          {
+            "quote": "Two months free on yearly billing",
+            "segment": 8,
+            "speaker": "You",
+            "startMs": 681600
+          }
+        ],
+        "startMs": 0,
+        "supported": true,
+        "text": "Yearly billing gets two months free"
+      },
+      {
+        "done": false,
+        "due": null,
+        "dueDate": null,
+        "edited": false,
+        "endMs": 0,
+        "id": "n3",
+        "kind": "decision",
+        "owner": null,
+        "quotes": [
+          {
+            "quote": "keep the launch on the twenty sixth",
+            "segment": 16,
+            "speaker": "You",
+            "startMs": 1440000
+          }
+        ],
+        "startMs": 0,
+        "supported": true,
+        "text": "The launch stays on the 26th and is reviewed on Tuesday"
+      },
+      {
+        "done": false,
+        "due": null,
+        "dueDate": null,
+        "edited": false,
+        "endMs": 0,
+        "id": "n4",
+        "kind": "question",
+        "owner": null,
+        "quotes": [
+          {
+            "quote": "business plan की price अभी final नहीं है",
+            "segment": 17,
+            "speaker": "Asha",
+            "startMs": 1540800
+          }
+        ],
+        "startMs": 0,
+        "supported": true,
+        "text": "What should the business plan cost?"
+      },
+      {
+        "done": false,
+        "due": null,
+        "dueDate": null,
+        "edited": false,
+        "endMs": 0,
+        "id": "n5",
+        "kind": "risk",
+        "owner": null,
+        "quotes": [
+          {
+            "quote": "the payment provider has not approved our account yet",
+            "segment": 12,
+            "speaker": "Dev",
+            "startMs": 1060800
+          },
+          {
+            "quote": "launch date आगे जाएगी",
+            "segment": 13,
+            "speaker": "Asha",
+            "startMs": 1161600
+          }
+        ],
+        "startMs": 0,
+        "supported": true,
+        "text": "The payment provider has not approved the account, which could move the launch"
+      },
+      {
+        "done": false,
+        "due": null,
+        "dueDate": null,
+        "edited": false,
+        "endMs": 0,
+        "id": "n6",
+        "kind": "risk",
+        "owner": null,
+        "quotes": [],
+        "startMs": 0,
+        "supported": false,
+        "text": "Competitors may copy the free plan"
+      },
+      {
+        "done": false,
+        "due": null,
+        "dueDate": null,
+        "edited": false,
+        "endMs": 0,
+        "id": "n7",
+        "kind": "point",
+        "owner": null,
+        "quotes": [
+          {
+            "quote": "the free plan gives away too much",
+            "segment": 3,
+            "speaker": "Dev",
+            "startMs": 201600
+          }
+        ],
+        "startMs": 0,
+        "supported": true,
+        "text": "Dev worries that the free plan gives away too much"
+      },
+      {
+        "done": false,
+        "due": null,
+        "dueDate": null,
+        "edited": false,
+        "endMs": 0,
+        "id": "n8",
+        "kind": "point",
+        "owner": null,
+        "quotes": [
+          {
+            "quote": "Leave the business plan as contact us for now",
+            "segment": 19,
+            "speaker": "You",
+            "startMs": 1730400
+          }
+        ],
+        "startMs": 0,
+        "supported": true,
+        "text": "The business plan is shown as \"contact us\" for now"
+      },
+      {
+        "done": false,
+        "due": "by Friday",
+        "dueDate": "2026-03-13",
+        "edited": false,
+        "endMs": 0,
+        "id": "a1",
+        "kind": "action",
+        "owner": "Dev",
+        "quotes": [
+          {
+            "quote": "I can update the pricing page by Friday",
+            "segment": 9,
+            "speaker": "Dev",
+            "startMs": 770400
+          }
+        ],
+        "startMs": 0,
+        "supported": true,
+        "text": "Update the pricing page"
+      },
+      {
+        "done": false,
+        "due": "next Wednesday",
+        "dueDate": "2026-03-18",
+        "edited": false,
+        "endMs": 0,
+        "id": "a2",
+        "kind": "action",
+        "owner": "Asha",
+        "quotes": [
+          {
+            "quote": "पाँच beta customers से बात करके feedback लाऊँगी",
+            "segment": 10,
+            "speaker": "Asha",
+            "startMs": 871200
+          }
+        ],
+        "startMs": 0,
+        "supported": true,
+        "text": "Collect feedback from five beta customers"
+      },
+      {
+        "done": false,
+        "due": "draft by Monday",
+        "dueDate": "2026-03-16",
+        "edited": false,
+        "endMs": 0,
+        "id": "a3",
+        "kind": "action",
+        "owner": "You",
+        "quotes": [
+          {
+            "quote": "I will write the launch email, draft by Monday",
+            "segment": 11,
+            "speaker": "You",
+            "startMs": 960000
+          }
+        ],
+        "startMs": 0,
+        "supported": true,
+        "text": "Write the launch email"
+      },
+      {
+        "done": false,
+        "due": null,
+        "dueDate": null,
+        "edited": false,
+        "endMs": 480000,
+        "id": "h1",
+        "kind": "highlight",
+        "owner": null,
+        "quotes": [
+          {
+            "quote": "Let us go with that",
+            "segment": 5,
+            "speaker": "You",
+            "startMs": 391200
+          }
+        ],
+        "startMs": 300000,
+        "supported": true,
+        "text": "Agreement on the limits of the free plan"
+      },
+      {
+        "done": false,
+        "due": null,
+        "dueDate": null,
+        "edited": false,
+        "endMs": 1260000,
+        "id": "h2",
+        "kind": "highlight",
+        "owner": null,
+        "quotes": [
+          {
+            "quote": "launch date आगे जाएगी",
+            "segment": 13,
+            "speaker": "Asha",
+            "startMs": 1161600
+          }
+        ],
+        "startMs": 1020000,
+        "supported": true,
+        "text": "Why the launch date may move"
+      },
+      {
+        "done": false,
+        "due": null,
+        "dueDate": null,
+        "edited": false,
+        "endMs": 480000,
+        "id": "c1",
+        "kind": "chapter",
+        "owner": null,
+        "quotes": [],
+        "startMs": 0,
+        "supported": null,
+        "text": "The three plans"
+      },
+      {
+        "done": false,
+        "due": null,
+        "dueDate": null,
+        "edited": false,
+        "endMs": 780000,
+        "id": "c2",
+        "kind": "chapter",
+        "owner": null,
+        "quotes": [],
+        "startMs": 480000,
+        "supported": null,
+        "text": "Team plan and yearly billing"
+      },
+      {
+        "done": false,
+        "due": null,
+        "dueDate": null,
+        "edited": false,
+        "endMs": 1080000,
+        "id": "c3",
+        "kind": "chapter",
+        "owner": null,
+        "quotes": [],
+        "startMs": 780000,
+        "supported": null,
+        "text": "Who does what"
+      },
+      {
+        "done": false,
+        "due": null,
+        "dueDate": null,
+        "edited": false,
+        "endMs": 1920000,
+        "id": "c4",
+        "kind": "chapter",
+        "owner": null,
+        "quotes": [],
+        "startMs": 1080000,
+        "supported": null,
+        "text": "Launch date and risks"
+      }
+    ],
+    "keywords": {
+      "edited": false,
+      "id": "n11",
+      "text": "pricing, beta, launch, free plan, payment provider"
+    },
+    "meeting": {
+      "actionsDone": 0,
+      "actionsOpen": 3,
+      "audioBytes": 41000000,
+      "created": "2026-03-12 10:30",
+      "deleting": false,
+      "durationS": 1920,
+      "id": "00000000-0000-4000-8000-000000000001",
+      "language": "hinglish",
+      "notes": {
+        "done": 0,
+        "error": null,
+        "stage": "notes",
+        "state": "done",
+        "total": 0
+      },
+      "segments": 20,
+      "speakers": [
+        "You",
+        "Asha",
+        "Dev"
+      ],
+      "state": "ready",
+      "summary": "The team settled the free and team plans for the beta and kept the launch on the 26th. The free plan is limited to five recordings a month, and yearly billing gets two months free.\n\nThe open points are the price of the business plan and the payment provider, which has not approved the account yet. The launch date is looked at again on Tuesday.",
+      "title": "Beta pricing and launch date",
+      "titleAuto": true,
+      "transcript": {
+        "done": 20,
+        "error": null,
+        "stage": "text",
+        "state": "done",
+        "total": 0
+      },
+      "video": true,
+      "videoBytes": 214000000
+    },
+    "pieces": [
+      {
+        "durationMs": 1920000,
+        "file": 2,
+        "startMs": 0,
+        "track": "mic"
+      },
+      {
+        "durationMs": 1919960,
+        "file": 3,
+        "startMs": 40,
+        "track": "remote"
+      },
+      {
+        "durationMs": 1918500,
+        "file": 1,
+        "startMs": 1500,
+        "track": "screen"
+      }
+    ],
+    "segments": [
+      {
+        "edited": false,
+        "endMs": 52800,
+        "flags": [],
+        "id": 1,
+        "roman": null,
+        "speaker": "You",
+        "speakerId": 1,
+        "startMs": 0,
+        "text": "Thanks for joining. The main thing today is the pricing for the beta, and then the launch date.",
+        "track": "mic"
+      },
+      {
+        "edited": false,
+        "endMs": 166080,
+        "flags": [],
+        "id": 2,
+        "roman": "Haan, mainne teen plans ka draft banaaya hai: free, team aur business.",
+        "speaker": "Asha",
+        "speakerId": 2,
+        "startMs": 100800,
+        "text": "Haan, मैंने तीन plans का draft बनाया है: free, team और business.",
+        "track": "remote"
+      },
+      {
+        "edited": false,
+        "endMs": 279360,
+        "flags": [],
+        "id": 3,
+        "roman": null,
+        "speaker": "Dev",
+        "speakerId": 3,
+        "startMs": 201600,
+        "text": "I looked at the draft. My worry is that the free plan gives away too much.",
+        "track": "remote"
+      },
+      {
+        "edited": false,
+        "endMs": 347040,
+        "flags": [],
+        "id": 4,
+        "roman": "Free plan mein sirph paanch recordings per month rakhte hain. usse zyaada nahin.",
+        "speaker": "Asha",
+        "speakerId": 2,
+        "startMs": 290400,
+        "text": "Free plan में सिर्फ पाँच recordings per month रखते हैं. उससे ज़्यादा नहीं.",
+        "track": "remote"
+      },
+      {
+        "edited": false,
+        "endMs": 460320,
+        "flags": [],
+        "id": 5,
+        "roman": null,
+        "speaker": "You",
+        "speakerId": 1,
+        "startMs": 391200,
+        "text": "Okay, five recordings a month on the free plan. Let us go with that.",
+        "track": "mic"
+      },
+      {
+        "edited": false,
+        "endMs": 561600,
+        "flags": [],
+        "id": 6,
+        "roman": null,
+        "speaker": "Dev",
+        "speakerId": 3,
+        "startMs": 480000,
+        "text": "Agreed. And the team plan at twelve dollars per seat?",
+        "track": "remote"
+      },
+      {
+        "edited": false,
+        "endMs": 641280,
+        "flags": [],
+        "id": 7,
+        "roman": "Twelve theek hai, but yearly billing par do maheene free dene chaahie.",
+        "speaker": "Asha",
+        "speakerId": 2,
+        "startMs": 580800,
+        "text": "Twelve ठीक है, but yearly billing पर दो महीने free देने चाहिए.",
+        "track": "remote"
+      },
+      {
+        "edited": false,
+        "endMs": 754560,
+        "flags": [],
+        "id": 8,
+        "roman": null,
+        "speaker": "You",
+        "speakerId": 1,
+        "startMs": 681600,
+        "text": "I like that. Two months free on yearly billing.",
+        "track": "mic"
+      },
+      {
+        "edited": false,
+        "endMs": 855840,
+        "flags": [],
+        "id": 9,
+        "roman": null,
+        "speaker": "Dev",
+        "speakerId": 3,
+        "startMs": 770400,
+        "text": "I can update the pricing page by Friday.",
+        "track": "remote"
+      },
+      {
+        "edited": false,
+        "endMs": 935520,
+        "flags": [],
+        "id": 10,
+        "roman": "aur main paanch beta customers se baat karke feedback laaoongi, next Wednesday tak.",
+        "speaker": "Asha",
+        "speakerId": 2,
+        "startMs": 871200,
+        "text": "और मैं पाँच beta customers से बात करके feedback लाऊँगी, next Wednesday तक.",
+        "track": "remote"
+      },
+      {
+        "edited": false,
+        "endMs": 1036800,
+        "flags": [],
+        "id": 11,
+        "roman": null,
+        "speaker": "You",
+        "speakerId": 1,
+        "startMs": 960000,
+        "text": "Good. I will write the launch email, draft by Monday.",
+        "track": "mic"
+      },
+      {
+        "edited": false,
+        "endMs": 1116480,
+        "flags": [],
+        "id": 12,
+        "roman": null,
+        "speaker": "Dev",
+        "speakerId": 3,
+        "startMs": 1060800,
+        "text": "One risk: the payment provider has not approved our account yet.",
+        "track": "remote"
+      },
+      {
+        "edited": false,
+        "endMs": 1229760,
+        "flags": [],
+        "id": 13,
+        "roman": "haan, agar approval is hafte nahin aaya to launch date aage jaaegi.",
+        "speaker": "Asha",
+        "speakerId": 2,
+        "startMs": 1161600,
+        "text": "हाँ, अगर approval इस हफ़्ते नहीं आया तो launch date आगे जाएगी.",
+        "track": "remote"
+      },
+      {
+        "edited": false,
+        "endMs": 1331040,
+        "flags": [],
+        "id": 14,
+        "roman": null,
+        "speaker": "You",
+        "speakerId": 1,
+        "startMs": 1250400,
+        "text": "Do we know when they will answer?",
+        "track": "mic"
+      },
+      {
+        "edited": false,
+        "endMs": 1410720,
+        "flags": [
+          "low_confidence"
+        ],
+        "id": 15,
+        "roman": null,
+        "speaker": "Dev",
+        "speakerId": 3,
+        "startMs": 1351200,
+        "text": "They said three to five working days, but nobody has confirmed it.",
+        "track": "remote"
+      },
+      {
+        "edited": false,
+        "endMs": 1512000,
+        "flags": [],
+        "id": 16,
+        "roman": null,
+        "speaker": "You",
+        "speakerId": 1,
+        "startMs": 1440000,
+        "text": "Then let us keep the launch on the twenty sixth and look at it again on Tuesday.",
+        "track": "mic"
+      },
+      {
+        "edited": false,
+        "endMs": 1625280,
+        "flags": [],
+        "id": 17,
+        "roman": "Sounds good. ek aur baat: business plan ki price abhi final nahin hai.",
+        "speaker": "Asha",
+        "speakerId": 2,
+        "startMs": 1540800,
+        "text": "Sounds good. एक और बात: business plan की price अभी final नहीं है.",
+        "track": "remote"
+      },
+      {
+        "edited": false,
+        "endMs": 1704960,
+        "flags": [],
+        "id": 18,
+        "roman": null,
+        "speaker": "Dev",
+        "speakerId": 3,
+        "startMs": 1641600,
+        "text": "Let us ask the first customers what they pay today for something similar.",
+        "track": "remote"
+      },
+      {
+        "edited": false,
+        "endMs": 1806240,
+        "flags": [],
+        "id": 19,
+        "roman": null,
+        "speaker": "You",
+        "speakerId": 1,
+        "startMs": 1730400,
+        "text": "Yes. Leave the business plan as contact us for now.",
+        "track": "mic"
+      },
+      {
+        "edited": false,
+        "endMs": 1885920,
+        "flags": [],
+        "id": 20,
+        "roman": null,
+        "speaker": "Asha",
+        "speakerId": 2,
+        "startMs": 1831200,
+        "text": "Perfect, thank you both.",
+        "track": "remote"
+      }
+    ],
+    "summary": {
+      "edited": false,
+      "id": "n9",
+      "text": "The team settled the free and team plans for the beta and kept the launch on the 26th. The free plan is limited to five recordings a month, and yearly billing gets two months free.\n\nThe open points are the price of the business plan and the payment provider, which has not approved the account yet. The launch date is looked at again on Tuesday."
+    },
+    "talk": [
+      {
+        "ms": 500160,
+        "share": 0.3630662020905923,
+        "speaker": "You",
+        "turns": 7
+      },
+      {
+        "ms": 454080,
+        "share": 0.329616724738676,
+        "speaker": "Asha",
+        "turns": 7
+      },
+      {
+        "ms": 423360,
+        "share": 0.3073170731707317,
+        "speaker": "Dev",
+        "turns": 6
+      }
+    ],
+    "template": "general"
+  },
+  "meetings": [
+    {
+      "actionsDone": 0,
+      "actionsOpen": 0,
+      "audioBytes": 5000000,
+      "created": "2026-03-12 10:30",
+      "deleting": false,
+      "durationS": 240,
+      "id": "00000000-0000-4000-8000-000000000008",
+      "language": "hinglish",
+      "notes": null,
+      "segments": 0,
+      "speakers": [],
+      "state": "queued",
+      "summary": null,
+      "title": null,
+      "titleAuto": false,
+      "transcript": null,
+      "video": false,
+      "videoBytes": 0
+    },
+    {
+      "actionsDone": 0,
+      "actionsOpen": 0,
+      "audioBytes": 11000000,
+      "created": "2026-03-12 10:30",
+      "deleting": false,
+      "durationS": 540,
+      "id": "00000000-0000-4000-8000-000000000004",
+      "language": "hinglish",
+      "notes": null,
+      "segments": 9,
+      "speakers": [
+        "You",
+        "Speaker 1",
+        "Speaker 2"
+      ],
+      "state": "processing",
+      "summary": null,
+      "title": null,
+      "titleAuto": false,
+      "transcript": {
+        "done": 9,
+        "error": null,
+        "stage": "text",
+        "state": "running",
+        "total": 20
+      },
+      "video": false,
+      "videoBytes": 0
+    },
+    {
+      "actionsDone": 0,
+      "actionsOpen": 3,
+      "audioBytes": 41000000,
+      "created": "2026-03-12 10:30",
+      "deleting": false,
+      "durationS": 1920,
+      "id": "00000000-0000-4000-8000-000000000001",
+      "language": "hinglish",
+      "notes": {
+        "done": 0,
+        "error": null,
+        "stage": "notes",
+        "state": "done",
+        "total": 0
+      },
+      "segments": 20,
+      "speakers": [
+        "You",
+        "Asha",
+        "Dev"
+      ],
+      "state": "ready",
+      "summary": "The team settled the free and team plans for the beta and kept the launch on the 26th. The free plan is limited to five recordings a month, and yearly billing gets two months free.\n\nThe open points are the price of the business plan and the payment provider, which has not approved the account yet. The launch date is looked at again on Tuesday.",
+      "title": "Beta pricing and launch date",
+      "titleAuto": true,
+      "transcript": {
+        "done": 20,
+        "error": null,
+        "stage": "text",
+        "state": "done",
+        "total": 0
+      },
+      "video": true,
+      "videoBytes": 214000000
+    },
+    {
+      "actionsDone": 0,
+      "actionsOpen": 2,
+      "audioBytes": 16000000,
+      "created": "2026-03-12 10:30",
+      "deleting": false,
+      "durationS": 720,
+      "id": "00000000-0000-4000-8000-000000000002",
+      "language": "hinglish",
+      "notes": {
+        "done": 0,
+        "error": null,
+        "stage": "notes",
+        "state": "done",
+        "total": 0
+      },
+      "segments": 6,
+      "speakers": [
+        "Speaker 1",
+        "Speaker 2",
+        "You"
+      ],
+      "state": "ready",
+      "summary": "The import screen is done and gets its tests today. Search takes about two seconds for a year of meetings and should get below half a second.",
+      "title": "Standup: import tests and search speed",
+      "titleAuto": true,
+      "transcript": {
+        "done": 6,
+        "error": null,
+        "stage": "text",
+        "state": "done",
+        "total": 0
+      },
+      "video": true,
+      "videoBytes": 88000000
+    },
+    {
+      "actionsDone": 0,
+      "actionsOpen": 0,
+      "audioBytes": 33000000,
+      "created": "2026-03-12 10:30",
+      "deleting": false,
+      "durationS": 1560,
+      "id": "00000000-0000-4000-8000-000000000005",
+      "language": "hinglish",
+      "notes": {
+        "done": 0,
+        "error": "the language model server does not answer",
+        "stage": "notes",
+        "state": "queued",
+        "total": 0
+      },
+      "segments": 6,
+      "speakers": [
+        "Speaker 1",
+        "Speaker 2",
+        "You"
+      ],
+      "state": "ready",
+      "summary": null,
+      "title": null,
+      "titleAuto": false,
+      "transcript": {
+        "done": 6,
+        "error": null,
+        "stage": "text",
+        "state": "done",
+        "total": 0
+      },
+      "video": false,
+      "videoBytes": 0
+    },
+    {
+      "actionsDone": 0,
+      "actionsOpen": 0,
+      "audioBytes": 58000000,
+      "created": "2026-03-12 10:30",
+      "deleting": false,
+      "durationS": 2820,
+      "id": "00000000-0000-4000-8000-000000000003",
+      "language": "hinglish",
+      "notes": {
+        "done": 0,
+        "error": null,
+        "stage": "notes",
+        "state": "done",
+        "total": 0
+      },
+      "segments": 6,
+      "speakers": [
+        "You",
+        "Speaker 1"
+      ],
+      "state": "ready",
+      "summary": "The candidate described a stuck queue consumer and the alert that came out of it.",
+      "title": "Interview: backend engineer",
+      "titleAuto": true,
+      "transcript": {
+        "done": 6,
+        "error": null,
+        "stage": "text",
+        "state": "done",
+        "total": 0
+      },
+      "video": false,
+      "videoBytes": 0
+    },
+    {
+      "actionsDone": 0,
+      "actionsOpen": 0,
+      "audioBytes": 47000000,
+      "created": "2026-03-12 10:30",
+      "deleting": false,
+      "durationS": 2280,
+      "id": "00000000-0000-4000-8000-000000000006",
+      "language": "hinglish",
+      "notes": null,
+      "segments": 0,
+      "speakers": [],
+      "state": "interrupted",
+      "summary": null,
+      "title": null,
+      "titleAuto": false,
+      "transcript": null,
+      "video": true,
+      "videoBytes": 402000000
+    },
+    {
+      "actionsDone": 0,
+      "actionsOpen": 0,
+      "audioBytes": 84000000,
+      "created": "2026-03-12 10:30",
+      "deleting": false,
+      "durationS": 3840,
+      "id": "00000000-0000-4000-8000-000000000007",
+      "language": "hinglish",
+      "notes": null,
+      "segments": 0,
+      "speakers": [],
+      "state": "failed",
+      "summary": null,
+      "title": null,
+      "titleAuto": false,
+      "transcript": {
+        "done": 0,
+        "error": "the worker ended without a result",
+        "stage": "plan",
+        "state": "failed",
+        "total": 0
+      },
+      "video": true,
+      "videoBytes": 731000000
+    }
+  ],
+  "models": {
+    "all": [
+      {
+        "download": 3088300744,
+        "here": false,
+        "licence": "Apache-2.0",
+        "name": "tara",
+        "page": "https://huggingface.co/Trelis/tara",
+        "purpose": "speech to text (Hindi, Hinglish, English)",
+        "size": 1081194564
+      },
+      {
+        "download": 643854,
+        "here": false,
+        "licence": "MIT",
+        "name": "vad",
+        "page": "https://github.com/snakers4/silero-vad",
+        "purpose": "finds speech, so that silence is never transcribed (Silero VAD)",
+        "size": 643854
+      },
+      {
+        "download": 1540506,
+        "here": false,
+        "licence": "MIT",
+        "name": "segmentation",
+        "page": "https://huggingface.co/csukuangfj/sherpa-onnx-pyannote-segmentation-3-0",
+        "purpose": "finds speaker changes (pyannote segmentation 3.0, int8)",
+        "size": 1540506
+      },
+      {
+        "download": 40257283,
+        "here": false,
+        "licence": "Apache-2.0",
+        "name": "speaker",
+        "page": "https://catalog.ngc.nvidia.com/orgs/nvidia/nemo/models/titanet_small",
+        "purpose": "tells voices apart (NVIDIA TitaNet-S)",
+        "size": 40257283
+      }
+    ],
+    "fetched": 0,
+    "pull": {
+      "error": null,
+      "model": null,
+      "running": false
+    },
+    "total": 3130742387
+  },
+  "search": [
+    {
+      "meeting": "00000000-0000-4000-8000-000000000001",
+      "source": "title",
+      "startMs": null,
+      "text": "Beta pricing and launch date",
+      "title": "Beta pricing and launch date"
+    },
+    {
+      "meeting": "00000000-0000-4000-8000-000000000004",
+      "source": "transcript",
+      "startMs": 216675,
+      "text": "I can update the [pricing] page by Friday.",
+      "title": null
+    },
+    {
+      "meeting": "00000000-0000-4000-8000-000000000001",
+      "source": "transcript",
+      "startMs": 770400,
+      "text": "I can update the [pricing] page by Friday.",
+      "title": "Beta pricing and launch date"
+    },
+    {
+      "meeting": "00000000-0000-4000-8000-000000000004",
+      "source": "transcript",
+      "startMs": 0,
+      "text": "... main thing today is the [pricing] for the beta, and then the ...",
+      "title": null
+    },
+    {
+      "meeting": "00000000-0000-4000-8000-000000000001",
+      "source": "transcript",
+      "startMs": 0,
+      "text": "... main thing today is the [pricing] for the beta, and then the ...",
+      "title": "Beta pricing and launch date"
+    },
+    {
+      "meeting": "00000000-0000-4000-8000-000000000001",
+      "source": "note",
+      "startMs": null,
+      "text": "[pricing], beta, launch, free plan, payment provider",
+      "title": "Beta pricing and launch date"
+    }
+  ]
+}

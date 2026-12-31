@@ -1,0 +1,28 @@
+# How to decode with each speech model. Where the files come from is in crates/ew-models/files.toml.
+# Token ids come from each model's own added_tokens.json, NOT from whisper.cpp's whisper_token_*()
+# helpers: whisper.cpp derives those from the vocabulary size, which is wrong for Tara (51904).
+
+[tara]
+vocab_size = 51904
+
+[tara.tokens]
+eot = 50257
+sot = 50258
+en = 50259
+hi = 50276
+mixedcode = 51866
+transcribe = 50360
+nospeech = 50363
+notimestamps = 50364
+
+[tara.suppress]
+# generation_config.json suppress_tokens below eot; the decoder also blocks every id above eot.
+always = [
+  1, 2, 7, 8, 9, 10, 14, 25, 26, 27, 28, 29, 31, 58, 59, 60, 61, 62, 63, 90, 91, 92, 93, 359, 503,
+  522, 542, 873, 893, 902, 918, 922, 931, 1350, 1853, 1982, 2460, 2627, 3246, 3253, 3268, 3536,
+  3846, 3961, 4183, 4667, 6585, 6647, 7273, 9061, 9383, 10428, 10929, 11938, 12033, 12331, 12562,
+  13793, 14157, 14635, 15265, 15618, 16553, 16604, 18362, 18956, 20075, 21675, 22520, 26130, 26161,
+  26435, 28279, 29464, 31650, 32302, 32470, 36865, 42863, 47425, 49870, 50254,
+]
+# begin_suppress_tokens: not allowed as the first generated token (a space, end of text).
+first = [220, 50257]

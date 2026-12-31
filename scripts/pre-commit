@@ -1,0 +1,5 @@
+#!/bin/sh
+# Refuse a commit that would add secrets, personal paths or recordings. Turn on once per clone:
+#   ln -s ../../scripts/pre-commit .git/hooks/pre-commit
+# The link is relative, so it also works after the clone is moved.
+exec python3 -I "$(git rev-parse --show-toplevel)/scripts/scan.py" --staged

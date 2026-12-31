@@ -1,0 +1,24 @@
+[package]
+name = "ew-worker"
+description = "Second job stage: turns chunks of sound into text."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+publish.workspace = true
+
+[features]
+# Release builds need one of these. Without them only the CPU is used, which is too slow and too hot.
+vulkan = ["ew-speech/vulkan"]
+metal = ["ew-speech/metal"]
+
+[dependencies]
+ew-audio = { path = "../../crates/ew-audio" }
+ew-models = { path = "../../crates/ew-models" }
+ew-speech = { path = "../../crates/ew-speech" }
+ew-types = { path = "../../crates/ew-types" }
+serde_json = "1"
+
+[lints]
+workspace = true

@@ -1,0 +1,66 @@
+# Every model file this program uses. The user downloads them; none is bundled or committed.
+# A file whose size or SHA-256 differs is refused. Decoding facts are in crates/ew-speech/models.toml.
+
+[[model]]
+name = "tara"
+purpose = "speech to text (Hindi, Hinglish, English)"
+page = "https://huggingface.co/Trelis/tara"
+licence = "Apache-2.0"
+# Made on this computer from the files below, because the authors publish no whisper.cpp version. The converter
+# (src/convert.rs) is deterministic, so its result is checked as well.
+result = { name = "tara-q5_0.bin", bytes = 1081194564, sha256 = "cc8dabaa29394d400df66d7612fe48974ec9509be42410dbf5fabb9bbc5a3ed2" }
+
+[[model.file]]
+name = "model.safetensors"
+url = "https://huggingface.co/Trelis/tara/resolve/d3c0d236dfdc773f9e32ba212b2f854f3730db77/model.safetensors"
+bytes = 3087229512
+sha256 = "48722cacd4a64028d785484b4d336ded216c401b52dc1f45a1686050835eac9b"
+
+[[model.file]]
+name = "vocab.json"
+url = "https://huggingface.co/Trelis/tara/resolve/d3c0d236dfdc773f9e32ba212b2f854f3730db77/vocab.json"
+bytes = 1036558
+sha256 = "e2aa043ef015641d363d8288e7c241c85e36a5c761fb303598e0710233344387"
+
+[[model.file]]
+name = "added_tokens.json"
+url = "https://huggingface.co/Trelis/tara/resolve/d3c0d236dfdc773f9e32ba212b2f854f3730db77/added_tokens.json"
+bytes = 34674
+sha256 = "0c4c90cd86a246f0646c82f63e5a53761d29673ead2486b3f4e4bd81e632c526"
+
+[[model]]
+name = "vad"
+purpose = "finds speech, so that silence is never transcribed (Silero VAD)"
+page = "https://github.com/snakers4/silero-vad"
+licence = "MIT"
+
+[[model.file]]
+name = "silero_vad.onnx"
+url = "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/silero_vad.onnx"
+bytes = 643854
+sha256 = "9e2449e1087496d8d4caba907f23e0bd3f78d91fa552479bb9c23ac09cbb1fd6"
+
+[[model]]
+name = "segmentation"
+purpose = "finds speaker changes (pyannote segmentation 3.0, int8)"
+page = "https://huggingface.co/csukuangfj/sherpa-onnx-pyannote-segmentation-3-0"
+licence = "MIT"
+
+[[model.file]]
+name = "pyannote-segmentation-3-0.int8.onnx"
+url = "https://huggingface.co/csukuangfj/sherpa-onnx-pyannote-segmentation-3-0/resolve/9403a6902bb58e3d5ae8c7e77c3422de279db2e0/model.int8.onnx"
+bytes = 1540506
+sha256 = "d582f4b4c6b48205de7e0643c57df0df5615a3c176189be3fc461e9d18827b5d"
+
+[[model]]
+name = "speaker"
+purpose = "tells voices apart (NVIDIA TitaNet-S)"
+page = "https://catalog.ngc.nvidia.com/orgs/nvidia/nemo/models/titanet_small"
+# The model page says: "covered by the license of the NeMo Toolkit", which is Apache-2.0.
+licence = "Apache-2.0"
+
+[[model.file]]
+name = "nemo_en_titanet_small.onnx"
+url = "https://huggingface.co/csukuangfj/speaker-embedding-models/resolve/7829dca2f727a909e19d85983779c16db91a8f98/nemo_en_titanet_small.onnx"
+bytes = 40257283
+sha256 = "ad4a1802485d8b34c722d2a9d04249662f2ece5d28a7a039063ca22f515a789e"

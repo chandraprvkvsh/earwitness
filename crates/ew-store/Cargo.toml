@@ -1,0 +1,23 @@
+[package]
+name = "ew-store"
+description = "SQLite store, recovery and deletion."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+ew-types = { version = "0.1.0", path = "../ew-types" }
+rusqlite = { version = "0.44.0", features = ["bundled"] }
+rustix = { version = "1.1", features = ["fs"] }
+serde_json = "1"
+thiserror = "2"
+unicode-normalization = "0.1"
+
+[dev-dependencies]
+tempfile = "3"

@@ -1,0 +1,99 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - name: Secrets and personal data, in the files and in all history
+        run: |
+          python3 -I scripts/scan.py --tree
+          python3 -I scripts/scan.py --history
+      - name: Tests of the scan and the installer
+        run: python3 -m unittest discover -s tests
+  licences:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - run: rustup toolchain install stable --profile minimal
+      - name: cargo-deny
+        run: |
+          name=cargo-deny-0.22.3-x86_64-unknown-linux-musl
+          curl --fail --location --proto '=https' --output "$RUNNER_TEMP/deny.tar.gz" \
+            "https://github.com/EmbarkStudios/cargo-deny/releases/download/0.22.3/$name.tar.gz"
+          echo "f035cdae94653ba549241b4ef9e442b35649e9f7f5c1ee462381571763a9ff8c  $RUNNER_TEMP/deny.tar.gz" | sha256sum -c -
+          tar -xzf "$RUNNER_TEMP/deny.tar.gz" -C "$RUNNER_TEMP"
+          "$RUNNER_TEMP/$name/cargo-deny" check
+  linux:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v7
+      - name: System packages
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y cmake pkg-config libclang-dev libdbus-1-dev libgstreamer1.0-dev \
+            libgstreamer-plugins-base1.0-dev gstreamer1.0-tools gstreamer1.0-plugins-base \
+            gstreamer1.0-plugins-good gstreamer1.0-plugins-bad gstreamer1.0-plugins-ugly gstreamer1.0-libav \
+            libwebkit2gtk-4.1-dev libayatana-appindicator3-dev librsvg2-dev libvulkan-dev glslc spirv-headers
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: rustup toolchain install stable --profile minimal -c clippy -c rustfmt
+      # The page first: the app has it compiled in.
+      - name: Page
+        working-directory: app/ui
+        run: |
+          npm ci
+          npm run licences
+          npm run typecheck
+          npm run lint
+          npm test
+          npm run build
+      - run: scripts/fetch-sherpa.sh
+      - run: cargo fmt --all --check
+      - run: cargo clippy --workspace --exclude media-window --all-targets --locked -- -D warnings
+      - run: cargo test --workspace --exclude media-window --locked
+      - name: THIRD_PARTY.md names every crate
+        run: |
+          cargo fetch --locked
+          EW_REQUIRE_CRATES=1 python3 -m unittest discover -s tests -p test_third_party.py
+      - name: The GPU build
+        run: cargo build -p ew-worker --features vulkan --locked
+  macos:
+    # Costs much more than Linux: only on main and by hand.
+    if: github.event_name != 'pull_request'
+    runs-on: macos-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: rustup toolchain install stable --profile minimal -c clippy
+      - name: Page
+        working-directory: app/ui
+        run: |
+          npm ci
+          npm run build
+      - run: scripts/fetch-sherpa.sh
+      # The programs first, so that a failure of the app does not hide theirs.
+      - run: cargo clippy --all-targets --locked -- -D warnings
+      - run: cargo test --locked --no-fail-fast
+      - name: The app
+        run: cargo clippy -p earwitness-app --all-targets --locked -- -D warnings
+      - name: The GPU build
+        run: cargo build -p ew-worker --features metal --locked

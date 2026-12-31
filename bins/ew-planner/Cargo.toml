@@ -1,0 +1,18 @@
+[package]
+name = "ew-planner"
+description = "First job stage: finds speech and speakers and cuts the sound into chunks."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+publish.workspace = true
+
+[dependencies]
+ew-audio = { path = "../../crates/ew-audio" }
+ew-models = { path = "../../crates/ew-models" }
+ew-types = { path = "../../crates/ew-types" }
+ew-voice = { path = "../../crates/ew-voice" }
+
+[lints]
+workspace = true

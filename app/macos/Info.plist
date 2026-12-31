@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleIdentifier</key>
+  <string>io.github.chandraprvkvsh.earwitness</string>
+  <key>CFBundleName</key>
+  <string>Earwitness</string>
+  <key>CFBundleDisplayName</key>
+  <string>Earwitness</string>
+  <key>CFBundleExecutable</key>
+  <string>earwitness</string>
+  <key>CFBundleIconFile</key>
+  <string>icon</string>
+  <key>CFBundlePackageType</key>
+  <string>APPL</string>
+  <key>CFBundleShortVersionString</key>
+  <string>@VERSION@</string>
+  <key>CFBundleVersion</key>
+  <string>@VERSION@</string>
+  <key>CFBundleInfoDictionaryVersion</key>
+  <string>6.0</string>
+  <key>CFBundleDevelopmentRegion</key>
+  <string>en</string>
+  <key>LSMinimumSystemVersion</key>
+  <string>15.0</string>
+  <key>LSApplicationCategoryType</key>
+  <string>public.app-category.productivity</string>
+  <key>NSHighResolutionCapable</key>
+  <true/>
+  <key>NSMicrophoneUsageDescription</key>
+  <string>Earwitness records your voice in meetings that you choose to record. The recording stays on this Mac.</string>
+  <key>NSAudioCaptureUsageDescription</key>
+  <string>Earwitness records what you hear in meetings that you choose to record. The recording stays on this Mac.</string>
+  <key>NSScreenCaptureUsageDescription</key>
+  <string>Earwitness records the sound of your Mac, and the screen if you ask for it. The recording stays on this Mac.</string>
+  <key>NSLocalNetworkUsageDescription</key>
+  <string>Earwitness can send transcripts to a language model server that you set up, for example one in your network.</string>
+  <key>NSAppTransportSecurity</key>
+  <dict>
+    <!-- The page plays recordings from the app's own server on 127.0.0.1. -->
+    <key>NSAllowsLocalNetworking</key>
+    <true/>
+  </dict>
+</dict>
+</plist>

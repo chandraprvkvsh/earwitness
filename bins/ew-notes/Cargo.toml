@@ -1,0 +1,22 @@
+[package]
+name = "ew-notes"
+description = "Third job stage: writes notes from a transcript with the language model that the user chose."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+publish.workspace = true
+
+[dependencies]
+ew-intel = { path = "../../crates/ew-intel" }
+ew-types = { path = "../../crates/ew-types" }
+
+[dev-dependencies]
+ew-core = { path = "../../crates/ew-core" }
+rusqlite = { version = "0.44", features = ["bundled"] }
+serde_json = "1"
+tempfile = "3"
+
+[lints]
+workspace = true

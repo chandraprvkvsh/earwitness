@@ -1,0 +1,29 @@
+[package]
+name = "ew-speech"
+description = "Text from speech with whisper.cpp and our own token loop."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+publish.workspace = true
+
+[features]
+# GPU backends. `vulkan` needs libvulkan-dev, glslc and spirv-headers at build time.
+vulkan = ["whisper-rs/vulkan"]
+metal = ["whisper-rs/metal"]
+
+[dependencies]
+ew-audio = { path = "../ew-audio" }
+ew-types = { path = "../ew-types" }
+serde = { version = "1", features = ["derive"] }
+thiserror = "2"
+toml = "0.9"
+whisper-rs = "=0.16.0"
+
+[dev-dependencies]
+hound = "3.5"
+serde_json = "1"
+
+[lints]
+workspace = true

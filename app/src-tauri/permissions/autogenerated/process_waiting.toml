@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-process-waiting"
+description = "Enables the process_waiting command without any pre-configured scope."
+commands.allow = ["process_waiting"]
+
+[[permission]]
+identifier = "deny-process-waiting"
+description = "Denies the process_waiting command without any pre-configured scope."
+commands.deny = ["process_waiting"]
