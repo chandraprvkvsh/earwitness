@@ -25,6 +25,9 @@ exceptions = [
     # BSD-like: keep the notice in source, do not misstate the origin, mark altered versions, no endorsement. No
     # copyleft. Rust port of libbzip2.
     { crate = "libbz2-rs-sys", allow = ["bzip2-1.0.6"] },
+    # The web root certificates the programs trust. The licence covers the certificate data and asks only that its
+    # text goes along when the data is shared.
+    { crate = "webpki-roots", allow = ["CDLA-Permissive-2.0"] },
     # Apache-2.0 with an added permission, which only removes duties.
     { crate = "target-lexicon", allow = ["Apache-2.0 WITH LLVM-exception"] },
 ]
