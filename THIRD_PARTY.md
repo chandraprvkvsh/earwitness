@@ -43,7 +43,7 @@ They come from your distribution. No package made from this repository may bundl
 | react-dom | 19.3.1 | MIT |
 | scheduler | 0.28.0 | MIT |
 
-## Rust crates in the programs (379, Linux and macOS together)
+## Rust crates in the programs (377, Linux and macOS together)
 
 Crates used only while building are not listed; `cargo deny check` covers them too.
 
@@ -75,7 +75,6 @@ Crates used only while building are not listed; `cargo deny check` covers them t
 | atk | 0.19.0 | MIT |
 | atk-sys | 0.19.0 | MIT |
 | atomic-waker | 1.1.2 | Apache-2.0 OR MIT |
-| base64 | 0.21.7 | MIT OR Apache-2.0 |
 | base64 | 0.23.1 | MIT OR Apache-2.0 |
 | bit-set | 0.11.1 | Apache-2.0 OR MIT |
 | bit-vec | 0.10.2 | Apache-2.0 OR MIT |
@@ -339,7 +338,6 @@ Crates used only while building are not listed; `cargo deny check` covers them t
 | static_assertions | 1.1.0 | MIT OR Apache-2.0 |
 | string_cache | 0.11.0 | MIT OR Apache-2.0 |
 | strsim | 0.11.1 | MIT |
-| swift-rs | 1.0.9 | MIT OR Apache-2.0 |
 | syn | 2.0.119 | MIT OR Apache-2.0 |
 | syn | 3.0.12 | MIT OR Apache-2.0 |
 | synstructure | 0.14.0 | MIT |
@@ -405,12 +403,12 @@ Crates used only while building are not listed; `cargo deny check` covers them t
 | x11-dl | 2.21.0 | MIT |
 | yoke | 0.8.4 | Unicode-3.0 |
 | yoke-derive | 0.8.4 | Unicode-3.0 |
-| zbus | 5.19.2 | MIT |
-| zbus | 6.11.1 | MIT |
-| zbus_macros | 5.19.2 | MIT |
-| zbus_macros | 6.11.1 | MIT |
+| zbus | 5.19.3 | MIT |
+| zbus | 6.12.0 | MIT |
+| zbus_macros | 5.19.3 | MIT |
+| zbus_macros | 6.12.0 | MIT |
 | zbus_names | 4.3.5 | MIT |
-| zbus_utils | 6.2.2 | MIT |
+| zbus_utils | 6.3.0 | MIT |
 | zcheapstr | 1.4.0 | MIT |
 | zerocopy | 0.8.66 | BSD-2-Clause OR Apache-2.0 OR MIT |
 | zerocopy-derive | 0.8.66 | BSD-2-Clause OR Apache-2.0 OR MIT |
